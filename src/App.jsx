@@ -87,7 +87,7 @@ export default function App() {
 
       <nav className="flex-1 space-y-2">
         <NavButton view="dashboard" icon={<Home size={20} />} label="Inicio" />
-        <NavButton view="clients" icon={<Users size={20} />} label="Pacientes" />
+        <NavButton view="clients" icon={<Users size={20} />} label="Clientes" />
         <NavButton view="new-client" icon={<Plus size={20} />} label="Nuevo Registro" />
         <NavButton view="agenda" icon={<Calendar size={20} />} label="Agenda" />
       </nav>
@@ -110,7 +110,7 @@ export default function App() {
   const MobileBottomNav = () => (
     <div className="md:hidden fixed bottom-0 w-full bg-white border-t border-slate-200 flex justify-around items-center p-2 pb-safe z-50 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
       <MobileNavBtn view="dashboard" icon={<Home size={24} />} label="Inicio" />
-      <MobileNavBtn view="clients" icon={<Users size={24} />} label="Pacientes" />
+      <MobileNavBtn view="clients" icon={<Users size={24} />} label="Clientes" />
       <div className="relative -top-5">
         <button 
           onClick={() => navigate('new-client')}
@@ -164,7 +164,7 @@ export default function App() {
           <div className="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 flex items-center gap-4">
             <div className="bg-slate-50 p-4 rounded-xl text-slate-600"><Users size={28} /></div>
             <div>
-              <p className="text-slate-500 text-sm font-medium">Pacientes</p>
+              <p className="text-slate-500 text-sm font-medium">Clientes</p>
               <p className="text-3xl font-bold text-slate-800">{clients.length}</p>
             </div>
           </div>
@@ -340,7 +340,7 @@ export default function App() {
     return (
       <div className="p-4 md:p-8 max-w-6xl mx-auto animate-in fade-in">
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6 md:mb-8">
-          <h2 className="text-2xl font-bold text-slate-800">Directorio de Pacientes</h2>
+          <h2 className="text-2xl font-bold text-slate-800">Directorio de Clientes</h2>
           <button onClick={() => navigate('new-client')} className="w-full sm:w-auto bg-slate-900 text-white px-5 py-3 rounded-xl flex justify-center items-center gap-2 hover:bg-slate-800 transition-colors shadow-md">
             <Plus size={18} /> Nuevo Paciente
           </button>
@@ -394,7 +394,7 @@ export default function App() {
                 ))}
                 {filtered.length === 0 && (
                   <tr>
-                    <td colSpan="4" className="py-8 text-center text-slate-500">No se encontraron pacientes.</td>
+                    <td colSpan="4" className="py-8 text-center text-slate-500">No se encontraron Clientes.</td>
                   </tr>
                 )}
               </tbody>
